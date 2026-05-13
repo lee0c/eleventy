@@ -1,0 +1,21 @@
+{
+  "allowedTypes": [],
+  "defaultFilename": "datetime",
+  "dir": "/content/posts",
+  "disableComments": false,
+  "disablePreview": false,
+  "draftByDefault": false,
+  "linkable": true,
+  "maxSize": null,
+  "permissions": {
+    "everybody": [
+      "everything"
+    ]
+  },
+  "rawEntityNames": true,
+  "schemas": [
+    "/.mattrbld/schemas/blog-post.json"
+  ],
+  "type": "md",
+  "urlTemplate": "/posts/:title/"
+}
